@@ -144,3 +144,6 @@ az webapp identity assign --name "keyvaultdotnetcorequickstart" --resource-group
 - [Azure Key Vault Documentation](https://docs.microsoft.com/en-us/azure/key-vault/)
 - [Azure SDK For .NET](https://github.com/Azure/azure-sdk-for-net)
 - [Azure REST API Reference](https://docs.microsoft.com/en-us/rest/api/keyvault/?redirectedfrom=AzureSamples)
+
+
+_Last checked: 10 December 2026_
